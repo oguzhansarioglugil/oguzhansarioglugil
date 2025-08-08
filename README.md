@@ -1,6 +1,6 @@
 ![MasterHead](https://github.com/user-attachments/assets/341231c8-34a6-4d1c-b3bc-cdb5d12c7fb6)
 # 💫 About Me:
-🔭 I’m currently working on -> C#, Visual Basic, Xamarin, Flutter/Dart, Laravel, PHP, .NET, .NET CORE
+🔭 I’m currently working on -> C#, Visual Basic, Xamarin, Flutter/Dart, Laravel, PHP, .NET, .NET CORE <br>
 🌱 I’m currently learning -> ReactJS, NodeJS, React Native
 
 
